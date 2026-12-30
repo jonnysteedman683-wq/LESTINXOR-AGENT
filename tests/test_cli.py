@@ -1,8 +1,14 @@
+import os
+import runpy
+import sys
+import unittest
 from pathlib import Path
+from unittest import mock
 from unittest.mock import MagicMock, patch
 
 import pytest
 
+from lestinxor import cli
 from lestinxor.cli import main
 
 
@@ -173,13 +179,6 @@ def test_workspace_and_check(tmp_path: Path):
                 "pytest -q",
             ]
         )
-import os
-import runpy
-import sys
-import unittest
-from unittest import mock
-
-from lestinxor import cli
 
 
 class AdditionalCLITests(unittest.TestCase):
